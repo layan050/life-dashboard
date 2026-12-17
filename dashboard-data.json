@@ -1,16 +1,10 @@
 {
-  "updated_at": "2026-12-17 17:30 UTC",
+  "updated_at": "2026-12-17 21:41 UTC",
   "widgets": {
     "chess": {
-      "status": "success",
-      "data": {
-        "title": "♟️ Chess.com",
-        "type": "game",
-        "category": "ألعب الآن",
-        "rating": "Rapid 1013",
-        "status_text": "لا توجد مباريات حديثة",
-        "link": "https://www.chess.com/member/laayyyaann"
-      }
+      "status": "error",
+      "error": "HTTPSConnectionPool(host='api.chess.com', port=443): Read timed out. (read timeout=10)",
+      "data": null
     },
     "github": {
       "status": "success",
